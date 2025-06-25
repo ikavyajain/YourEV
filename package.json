@@ -64,7 +64,7 @@
     "test": "npm version && cross-env TS_NODE_FILES=true jest --config='jest.config.ts'  --reporters='default' --reporters='./test/JestEvseReporter' --runInBand --logHeapUsage --verbose --colors"
   },
   "dependencies": {
-    "@angular/animations": "^14.1.1",
+    "@angular/animations": "^20.0.5",
     "@angular/cdk": "^14.0.5",
     "@angular/common": "^14.1.1",
     "@angular/compiler": "^14.1.1",
